@@ -1,6 +1,6 @@
 # Ayush Mapari
 
-**Founder @VOSTECH AI & Agentic AI Engineer | Building Secure ML Systems**
+**CO-Founder @VOSTECH AI & Agentic AI Engineer | Building Secure ML Systems**
 
 **Agentic AI • RAG Architecture • LLMs • Deep Learning • Cybersecurity**
 
@@ -17,7 +17,7 @@
 
 ---
 
-**Less Guesswork. More Intelligent Systems.**
+**Less Guesswork. More Intelligent Systems.**  
 **Let's Connect on**
 
 [![LinkedIn](https://shields.io)](https://linkedin.com)
