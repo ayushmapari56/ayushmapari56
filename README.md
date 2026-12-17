@@ -19,10 +19,3 @@
 
 **Less Guesswork. More Intelligent Systems.**  
 **Let's Connect on**
-
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Gmail](https://shields.io)](mailto:ayushmapari970@gmail.com)
-
-<p align="left">
-  <img src="https://skillicons.dev" alt="Tech Stack" />
-</p>
