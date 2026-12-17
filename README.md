@@ -1,52 +1,35 @@
-# Hey, I'm Ayush Mapari 👋
+# Ayush Mapari
 
-### Building Intelligent Systems
+**Founder @VOSTECH AI & Agentic AI Engineer | Building Secure ML Systems**
 
-**Artificial Intelligence • Generative AI • RAG • Cybersecurity**
+**Agentic AI • RAG Architecture • LLMs • Deep Learning • Cybersecurity**
 
 ---
 
-I'm an Artificial Intelligence undergraduate passionate about building intelligent systems and solving real-world problems through AI, automation, and software engineering.
+**Passionate about architecting autonomous Agentic AI workflows, Retrieval-Augmented Generation (RAG) pipelines, and secure Machine Learning systems to solve real-world problems.**
 
-Currently focused on developing practical AI applications, exploring LLM-powered systems, and strengthening my software engineering fundamentals.
-
-### 🚀 Currently Exploring
-
-- Generative AI & Large Language Models
+**Currently exploring:**
+- Agentic AI & Autonomous Workflows
 - Retrieval-Augmented Generation (RAG)
-- AI Agents & Workflow Automation
-- Machine Learning & Deep Learning
-- Cybersecurity & Intelligent Threat Detection
-- Data Structures & Algorithms
-
-### 🛠️ Technologies & Tools
-
-- **Languages:** Python, Java
-- **AI/ML:** Machine Learning, Generative AI, Embeddings
-- **Backend:** FastAPI, REST APIs, Pydantic
-- **Vector Databases:** ChromaDB, FAISS
-- **Databases:** MySQL
-- **Tools:** Git, GitHub, VS Code, Docker
-
-### 💻 What I'm Building
-
-- AI-powered RAG applications
-- Intelligent document processing systems
-- AI-driven cybersecurity solutions
-- Workflow automation tools
-
-### 🎯 My Goals
-
-- Build production-ready AI applications.
-- Contribute to meaningful open-source projects.
-- Become a skilled GenAI / RAG Engineer.
-- Continuously learn, build, and improve.
-
-### 🤝 Connect With Me
-
-- **LinkedIn:** [Ayush Mapari](https://www.linkedin.com/in/ayush-mapari-6ba975320/)
-- **GitHub:** [@ayushmapari56](https://github.com/ayushmapari56)
+- Large Language Models (LLMs) & NLP
+- AI Security & Cloud Tooling
+- Open Source
 
 ---
 
-*"Learn continuously. Build relentlessly. Create impact."*
+**Less Guesswork. More Intelligent Systems.**
+**Let's Connect on**
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Gmail](https://shields.io)](mailto:ayushmapari970@gmail.com)
+
+<p align="left">
+  <img src="https://githubusercontent.com" alt="python" width="35" height="35"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="pytorch" width="35" height="35"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="java" width="35" height="35"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="django" width="35" height="35"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="fastapi" width="35" height="35"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="react" width="35" height="35"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="docker" width="35" height="35"/>&nbsp;&nbsp;
+  <img src="https://githubusercontent.com" alt="git" width="35" height="35"/>
+</p>
